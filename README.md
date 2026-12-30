@@ -1,23 +1,31 @@
-# assignment-2-user-stories
-user stories,acceptance criteria DoR and DoD for student activity management system
+# Student Activity Management System
 
-# student Activity Management System
+## Problem Statement
+A college wants to develop a Student Activity Management System to manage student registrations, events, and activity participation in a simple and organized way.
 
-## problem statement
-A college wants to develop a student Activity management sysytem
+## Stakeholders
+1. **Student:** Registers on the portal and participates in events.
+2. **Administrator (Admin):** Creates and manages events and users.
+3. **Faculty Coordinator:** Monitors student activities and participation.
+4. **Event Organizer:** Updates event schedules and details.
+5. **System Tester / Management:** Validates the system and views reports.
 
-## Stackholders
-1.**student:** register on the portal
-2.**Administrator (Admin):** creates a
-3.**Faculty coordinator:** monitors st
-4.**Event organizer:** updates event s
-5.**System Tester / Management:** vali
+## User Stories (Product Backlog)
+- **US-1:** As a student, I want to register on the portal so that I can participate in activities.
+- **US-2:** As a student, I want to login to the portal so that I can access my account.
+- **US-3:** As a student, I want to view all events so that I can choose an event.
+- **US-4:** As a student, I want to register for an event so that I can participate in it.
+- **US-5:** As an admin, I want to add new events so that students can view them.
+- **US-6:** As an admin, I want to approve student registrations so that only valid students can participate.
+- **US-7:** As a faculty coordinator, I want to view student participation reports so that I can monitor activities.
 
-## user stories (product Backlog)
-- **US-1:** As a student, I want to reg
-- **US-2:** As a student, I want to log
-- **US-3:** As a student, I want to vie
-- **US-4:** As a student, I want to reg
-- **US-5:** As a admin, I want to add
-- **US-6:** As a admin, I want to appr
-- **US-7:** As a faculty coordinator,  
+## Features
+- Student Registration and Login
+- View Events
+- Event Registration
+- Admin Event Management
+- Faculty Monitoring
+- Reports
+
+## Conclusion
+This system helps the college to manage student activities easily and reduces manual work.
